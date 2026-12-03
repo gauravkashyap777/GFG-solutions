@@ -2,7 +2,7 @@ class Solution {
     public int strStr(String haystack, String needle) {
         
 
-        for(int i=0;i<haystack.length()-1;i++){
+        for(int i=0;i<=haystack.length()-needle.length();i++){
             for(int j=0;j<needle.length();j++){
                 if(needle.charAt(j) != haystack.charAt(i+j)){
                    // return i;
