@@ -60,9 +60,9 @@ Therefore, no valid index exists, so the answer is -1.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.8 MB  
-**Submitted:** 2026-12-04T13:03:27.308Z  
+**Runtime:** 1 ms (beats 81.30%)  
+**Memory:** 42.8 MB (beats 62.47%)  
+**Submitted:** 2026-12-04T13:11:25.806Z  
 
 ```java
 class Solution {
@@ -72,9 +72,12 @@ class Solution {
         int j = s.length()-1;
 
         while(i<=j){
-            if(s.charAt(i) != s.charAt(j) ){
-                return 1;
+            if( s.charAt(i) == s.charAt(j) ){
+                return i;
             }
+            // if(s.charAt(i) == s.charAt(i+1)){
+            //     return 0;
+            // }
             i++;
             j--;
         }
