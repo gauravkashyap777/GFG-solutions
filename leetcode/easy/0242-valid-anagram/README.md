@@ -8,6 +8,8 @@ Given two strings `s` and `t`, return `true` if `t` is an anagram of `s`, and `f
 
  
 
+Original
+Java
  **Example 1:** 
 
  **Input:**  s = "anagram", t = "nagaram"
@@ -34,31 +36,51 @@ Given two strings `s` and `t`, return `true` if `t` is an anagram of `s`, and `f
 ## Solution
 
 **Language:** Java  
-**Runtime:** 6 ms (beats 47.82%)  
-**Memory:** 44 MB (beats 88.58%)  
-**Submitted:** 2026-10-30T18:43:34.301Z  
+**Runtime:** 6 ms (beats 53.68%)  
+**Memory:** 44 MB (beats 71.83%)  
+**Submitted:** 2026-12-06T09:09:01.418Z  
 
 ```java
 class Solution {
     public boolean isAnagram(String s, String t) {
 
-        if (s.length() != t.length()) {
-            return false;
+        // if (s.length() != t.length()) {
+        //     return false;
 
-        }
+        // }
 
-        int[] freq = new int[26];
+        // int[] freq = new int[26];
 
-        for (int i = 0; i < s.length(); i++) {
+        // for (int i = 0; i < s.length(); i++) {
+        //     freq[s.charAt(i) - 'a']++;
+        //     freq[t.charAt(i) - 'a']--;
+        // }
+        // for (int i = 0; i < 26; i++) {
+        //     if (freq[i] != 0) {
+        //         return false;
+        //     }
+        // }
+        // return true;  
+
+
+
+       if(s.length() != t.length()){
+             return false;
+       }
+
+           int[] freq = new int[26];
+
+           for(int i=0;i<s.length();i++){
             freq[s.charAt(i) - 'a']++;
             freq[t.charAt(i) - 'a']--;
-        }
-        for (int i = 0; i < 26; i++) {
-            if (freq[i] != 0) {
+           }
+           for(int i=0;i<26;i++){
+            if(freq[i] != 0){
                 return false;
             }
-        }
-        return true;
+           }
+
+           return true;
     }
 }
 ```
