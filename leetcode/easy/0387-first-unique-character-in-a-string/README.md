@@ -42,9 +42,9 @@ The character `'l'` at index 0 is the first character that does not occur at any
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.8 MB  
-**Submitted:** 2026-12-08T09:09:56.099Z  
+**Runtime:** 26 ms (beats 50.73%)  
+**Memory:** 46.4 MB (beats 65.12%)  
+**Submitted:** 2026-12-08T09:10:02.371Z  
 
 ```java
 class Solution {
