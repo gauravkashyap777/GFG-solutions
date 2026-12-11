@@ -56,18 +56,20 @@ Explanation: Joe is the only employee who earns more than his manager.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 390 ms (beats 72.15%)  
+**Runtime:** 377 ms (beats 70.15%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-11-30T17:00:43.000Z  
+**Submitted:** 2026-12-11T14:10:29.300Z  
 
 ```sql
-# Write your MySQL query statement below
+# Write your MySQL query statement b
 
 
-SELECT  e.name AS Employee  FROM Employee e
-JOIN Employee m
-ON e.managerId = m.id
-WHERE e.salary > m.salary
+
+SELECT e.name AS Employee
+FROM Employee AS e
+INNER JOIN Employee AS m
+ON e.managerID = m.id
+WHERE e.salary > m.salary;
 ```
 
 ---
