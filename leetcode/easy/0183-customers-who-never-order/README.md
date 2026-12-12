@@ -78,19 +78,16 @@ Output:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 769 ms (beats 24.62%)  
+**Runtime:** 470 ms (beats 87.48%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-02T17:19:17.517Z  
+**Submitted:** 2026-12-12T17:09:50.922Z  
 
 ```sql
-# Write your MySQL query statement below
+SELECT name AS Customers FROM  Customers
+WHERE id NOT IN(
+ SELECT customerId FROM
+    Orders
 
-
-SELECT name AS Customers 
-FROM Customers 
-WHERE id NOT IN (
-    SELECT customerId 
-    FROM Orders
 );
 ```
 
