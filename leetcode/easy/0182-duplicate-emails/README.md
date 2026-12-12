@@ -53,17 +53,17 @@ Explanation: a@b.com is repeated two times.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 316 ms (beats 95.14%)  
+**Runtime:** 325 ms (beats 86.51%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-11-29T19:36:22.598Z  
+**Submitted:** 2026-12-12T16:43:11.504Z  
 
 ```sql
 # Write your MySQL query statement below
 
-SELECT email FROM Person
-GROUP BY email
-HAVING COUNT(*) > 1
 
+SELECT email  FROM Person
+GROUP BY Email
+HAVING COUNT(*) > 1
 ```
 
 ---
