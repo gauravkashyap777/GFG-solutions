@@ -59,15 +59,15 @@ Output:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 417 ms (beats 99.17%)  
+**Runtime:** 439 ms (beats 92.37%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-07T11:17:40.249Z  
+**Submitted:** 2026-12-13T10:41:24.984Z  
 
 ```sql
-SELECT
-    player_id,
-    MIN(event_date) AS first_login
-FROM Activity
+
+
+
+SELECT player_id,MIN(event_date) AS first_login FROM Activity
 GROUP BY player_id;
 ```
 
