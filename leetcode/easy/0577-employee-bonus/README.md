@@ -84,18 +84,20 @@ Output:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 830 ms (beats 90.80%)  
+**Runtime:** 913 ms (beats 76.58%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-08T10:32:29.713Z  
+**Submitted:** 2026-12-14T11:00:04.769Z  
 
 ```sql
 # Write your MySQL query statement below
 
 
-SELECT e.name , b.bonus
-FROM Employee e
+
+
+
+SELECT e.name, b.bonus FROM Employee e
 LEFT JOIN Bonus b
-ON e.empID = b.empID
+ON e.empId = b.empId
 WHERE b.bonus is NULL OR b.bonus < 1000
 ```
 
