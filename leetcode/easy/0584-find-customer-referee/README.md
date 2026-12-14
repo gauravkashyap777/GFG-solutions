@@ -62,15 +62,17 @@ Output:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 459 ms (beats 77.68%)  
+**Runtime:** 510 ms (beats 63.57%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-09T15:32:59.047Z  
+**Submitted:** 2026-12-14T11:06:51.791Z  
 
 ```sql
 # Write your MySQL query statement below
-SELECT name
-FROM Customer
-WHERE referee_id != 2
+
+
+
+   SELECT name FROM Customer
+   WHERE referee_id != 2
    OR referee_id IS NULL;
 ```
 
