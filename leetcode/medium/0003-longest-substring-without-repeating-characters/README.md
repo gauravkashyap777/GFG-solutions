@@ -48,45 +48,74 @@ Notice that the answer must be a substring, "pwke" is a subsequence and not a su
 ## Solution
 
 **Language:** Java  
-**Runtime:** 77 ms (beats 17.24%)  
-**Memory:** 47.2 MB (beats 87.33%)  
-**Submitted:** 2026-12-10T09:25:33.964Z  
+**Runtime:** 70 ms (beats 28.43%)  
+**Memory:** 47.6 MB (beats 15.49%)  
+**Submitted:** 2026-12-15T09:34:17.027Z  
 
 ```java
 class Solution {
     public int lengthOfLongestSubstring(String s) {
 
+        // HashSet<Character> set = new HashSet<>();
+        // int count = 0;
+        // int max = 0;
+        // int left =0;
+        // for (int i = 0; i < s.length(); i++) {
+        //     char ch = s.charAt(i);
+        //     if (!set.contains(ch)) {
+        //         set.add(ch);
+        //         count++;
+        //     }else{
+        //         while(set.contains(ch)){
+        //             char remove = s.charAt(left);
+        //             set.remove(remove);
+        //             left++;
+        //             count--;
+        //            // count++;
+        //         }
+        //         set.add(ch);
+        //         count++;
+        //     }
+
+        //         if (count > max) {
+        //             max = count;
+        //         }
+
+        // }
+
+        // return max;
+
         HashSet<Character> set = new HashSet<>();
+
         int count = 0;
         int max = 0;
-        int left =0;
+        int left = 0;
+
+
         for (int i = 0; i < s.length(); i++) {
             char ch = s.charAt(i);
+
             if (!set.contains(ch)) {
                 set.add(ch);
                 count++;
-            }else{
-                while(set.contains(ch)){
+            } else {
+                while (set.contains(ch)) {
                     char remove = s.charAt(left);
                     set.remove(remove);
                     left++;
                     count--;
-                   // count++;
                 }
                 set.add(ch);
                 count++;
             }
 
-           
-                
-
-                if (count > max) {
-                    max = count;
-                }
-            
+            if (count > max) {
+                max = count;
+            }
         }
 
         return max;
+
     }
 }
 
