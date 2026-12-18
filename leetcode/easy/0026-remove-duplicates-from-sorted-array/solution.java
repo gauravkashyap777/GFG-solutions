@@ -1,12 +1,20 @@
 class Solution {
     public int removeDuplicates(int[] nums) {
-        int index =1;
-        for(int i=1;i<nums.length;i++){
-          if(nums[i] != nums[i-1]){
-               nums[index] = nums[i];
-               index++;
-            }
+
+         int n = nums.length;
+            
+            TreeSet<Integer> st = new TreeSet<>();
+          // int count=0;
+            int index=0;
+        for(int i=0;i<n;i++){
+            st.add(nums[i]);
+  
         }
-        return index;
+        for(int val:st){
+            nums[index] = val;
+            index++;
+        }
+
+          return st.size();
     }
-}
+}      
