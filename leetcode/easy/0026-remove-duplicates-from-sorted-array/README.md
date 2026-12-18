@@ -4,11 +4,14 @@
 
 ## Problem
 
-Given an integer array `nums` sorted in  **non-decreasing order**, remove the duplicates  **in-place**  such that each unique element appears only  **once**. The  **relative order**  of the elements should be kept the  **same**.
+You are given an integer array `nums` sorted in **non-decreasing order**. Let `k` be the number of distinct elements in `nums`.
 
-Consider the number of  *unique elements*  in `nums` to be `k​​​​​​​`​​​​​​​. After removing duplicates, return the number of unique elements `k`.
+Your task is to:
 
-The first `k` elements of `nums` should contain the unique numbers in  **sorted order**. The remaining elements beyond index `k - 1` can be ignored.
+- Modify `nums` **in-place** so that its first `k` elements contain each distinct value exactly once, in sorted order.
+- Return `k`.
+
+Only the first `k` elements of `nums` are checked. The remaining elements can have any value, and you do not need to change the length of the array.
 
  **Custom Judge:** 
 
@@ -27,10 +30,12 @@ for (int i = 0; i < k; i++) {
 
 ```
 
-If all assertions pass, then your solution will be  **accepted**.
+If all assertions pass, then your solution will be **accepted**.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -55,30 +60,38 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 
  **Constraints:** 
 
-- 1 <= nums.length <= 3 * 104
-- -100 <= nums[i] <= 100
-- nums is sorted in non-decreasing order.
+- `1 <= nums.length <= 3 * 104`
+- `-100 <= nums[i] <= 100`
+- `nums` is sorted in **non-decreasing** order.
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 79.93%)  
-**Memory:** 46.1 MB (beats 97.25%)  
-**Submitted:** 2026-10-25T18:07:07.172Z  
+**Runtime:** 6 ms (beats 4.42%)  
+**Memory:** 46.5 MB (beats 10.07%)  
+**Submitted:** 2026-12-18T16:59:17.651Z  
 
 ```java
 class Solution {
     public int removeDuplicates(int[] nums) {
-        int index =1;
-        for(int i=1;i<nums.length;i++){
-          if(nums[i] != nums[i-1]){
-               nums[index] = nums[i];
-               index++;
-            }
+
+         int n = nums.length;
+            
+            TreeSet<Integer> st = new TreeSet<>();
+          // int count=0;
+            int index=0;
+        for(int i=0;i<n;i++){
+            st.add(nums[i]);
+  
         }
-        return index;
+        for(int val:st){
+            nums[index] = val;
+            index++;
+        }
+
+          return st.size();
     }
-}
+}      
 ```
 
 ---
