@@ -4,9 +4,9 @@
 
 ## Problem
 
-A phrase is a  **palindrome**  if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward. Alphanumeric characters include letters and numbers.
+A phrase is a **palindrome** if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward. Alphanumeric characters include letters and numbers.
 
-Given a string `s`, return `true` *if it is a  **palindrome**, or* `false` *otherwise*.
+Given a string `s`, return `true` *if it is a **palindrome**, or* `false` *otherwise*.
 
  
 
@@ -44,15 +44,15 @@ Since an empty string reads the same forward and backward, it is a palindrome.
 
  **Constraints:** 
 
-- 1 <= s.length <= 2 * 105
-- s consists only of printable ASCII characters.
+- `1 <= s.length <= 2 * 105`
+- `s` consists only of printable ASCII characters.
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 3 ms (beats 86.60%)  
-**Memory:** 43.9 MB (beats 70.16%)  
-**Submitted:** 2026-12-05T10:26:34.417Z  
+**Runtime:** 3 ms (beats 93.72%)  
+**Memory:** 44.4 MB (beats 37.70%)  
+**Submitted:** 2026-12-20T17:40:21.268Z  
 
 ```java
 
