@@ -48,33 +48,38 @@ Output: false
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.1 MB  
-**Submitted:** 2026-12-23T14:00:15.451Z  
+**Runtime:** 2 ms (beats 45.37%)  
+**Memory:** 42.3 MB (beats 5.79%)  
+**Submitted:** 2026-12-23T17:04:02.943Z  
 
 ```java
 class Solution {
     public boolean isHappy(int n) {
-    
 
-       int i=0;
-       int j = n-1;
+        HashSet<Integer> set = new HashSet<>();
 
+        while (n != 1) {
 
-            if(n<9){
+            if (set.contains(n)) {
                 return false;
             }
 
-           while(n>0){
-           
-           if(Math.sqrt(i) + Math.sqrt(j) !=1){
-            return true;
-            
-           }
+            set.add(n);
+
+            int sum = 0;
+
+            while (n > 0) {
+                int digit = n % 10;
+                sum += digit * digit;
+                n = n / 10;
+            }
+
+            n = sum;
         }
-        return true;  
-    } 
-} 
+
+        return true;
+    }
+}
 ```
 
 ---
