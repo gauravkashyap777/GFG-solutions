@@ -38,27 +38,25 @@ Output: ["h","a","n","n","a","H"]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 99.47%)  
-**Memory:** 47.9 MB (beats 34.45%)  
-**Submitted:** 2026-12-16T17:30:44.778Z  
+**Runtime:** 1 ms (beats 99.49%)  
+**Memory:** 47.8 MB (beats 51.83%)  
+**Submitted:** 2026-12-25T10:59:40.546Z  
 
 ```java
 class Solution {
     public void reverseString(char[] s) {
 
-            int i=0;
-            int j = s.length-1;
+       int i=0;
+       int j= s.length-1;
 
-            while(i<j){
+       while(i<j) {
+        char temp = s[i];
+         s[i] = s[j];
+         s[j] = temp;
+         i++;
+         j--;
+       }
 
-               char temp = s[i];
-               s[i] = s[j];
-               s[j] = temp;
-
-               i++;
-               j--;
-            }
-           // return s.toString();
     }
 }
 ```
