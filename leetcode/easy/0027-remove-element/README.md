@@ -69,28 +69,23 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.7 MB (beats 91.50%)  
-**Submitted:** 2026-12-17T17:14:40.761Z  
+**Runtime:** 0 ms  
+**Memory:** 42.4 MB  
+**Submitted:** 2026-12-25T10:51:36.895Z  
 
 ```java
 class Solution {
     public int removeElement(int[] nums, int val) {
-        
-        int n = nums.length;
-        ArrayList<Integer> ans = new ArrayList<>();
+     
+          ArrayList<Integer> ans = new ArrayList<>();
+               
+          for(int i=0;i<nums.length;i++){
 
-
-          
-        for(int i=0;i<n;i++){
             if(nums[i] != val){
                 ans.add(nums[i]);
-                
             }
-        }
-             for(int i=0;i<ans.size();i++){
-                nums[i] = ans.get(i);
-             }
+          }
+         
           return ans.size();
     }
 }
