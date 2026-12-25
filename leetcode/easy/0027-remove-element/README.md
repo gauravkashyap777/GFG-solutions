@@ -69,9 +69,9 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42.4 MB  
-**Submitted:** 2026-12-25T10:51:36.895Z  
+**Runtime:** 1 ms (beats 3.13%)  
+**Memory:** 43.3 MB (beats 8.20%)  
+**Submitted:** 2026-12-25T10:51:55.127Z  
 
 ```java
 class Solution {
@@ -84,6 +84,9 @@ class Solution {
             if(nums[i] != val){
                 ans.add(nums[i]);
             }
+          }
+          for(int i=0;i<ans.size();i++){
+            nums[i] = ans.get(i);
           }
          
           return ans.size();
