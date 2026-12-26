@@ -1,16 +1,26 @@
 class Solution {
     public int findDuplicate(int[] nums) {
-       Arrays.sort(nums);
-     //  ArrayList<Integer> ans = new ArrayList<>();
-    // HashSet<Integer> ans = new HashSet<>();
-        int n = nums.length-1;
-       // int ans =0;
-        for(int i=0;i<n;i++){
-            if(nums[i] ==  nums[i+1]){
-                return nums[i];
-                
-            }
+    
+
+        HashSet<Integer> set = new HashSet<>();
+       for(int i=0;i<nums.length;i++){
+        if(!set.contains(nums[i])){
+            set.add(nums[i]);
+        }else{
+           
+            return nums[i];
+           
         }
+
+       }
        return -1;
+       
     }
 }
+
+// 1. use hashset for store duplicate no
+// 2.  traverse
+// 3.  we will check if no is not contains then add in the hashset
+// 4. if no is contains then return that no
+
+// find duplicate no
