@@ -4,13 +4,13 @@
 
 ## Problem
 
-You are given a  **1-indexed**  array of integers `numbers` that is already  **sorted in non-decreasing order**.
+You are given a **1-indexed** array of integers `numbers` that is already **sorted in non-decreasing order**.
 
-Find  **two**  numbers such that they add up to a specific `target` number. Let these two numbers be `numbers[index1]` and `numbers[index2]` where `1 <= index1 < index2 <= numbers.length`.
+Find **two** numbers such that they add up to a specific `target` number. Let these two numbers be `numbers[index1]` and `numbers[index2]` where `1 <= index1 < index2 <= numbers.length`.
 
 Return the indices of the two numbers `index1` and `index2` as an integer array `[index1, index2]` of length 2.
 
-The tests are generated such that there is  **exactly one solution**. You  **may not**  use the same element twice.
+The tests are generated such that there is **exactly one solution**. You **may not** use the same element twice.
 
 Your solution must use only constant extra space.
 
@@ -47,57 +47,54 @@ Explanation: The sum of -1 and 0 is -1. Therefore index1 = 1, index2 = 2. We ret
 
  **Constraints:** 
 
-- 2 <= numbers.length <= 3 * 104
-- -1000 <= numbers[i] <= 1000
-- numbers is sorted in non-decreasing order.
-- -1000 <= target <= 1000
-- The tests are generated such that there is exactly one solution.
+- `2 <= numbers.length <= 3 * 104`
+- `-1000 <= numbers[i] <= 1000`
+- `numbers` is sorted in **non-decreasing order**.
+- `-1000 <= target <= 1000`
+- The tests are generated such that there is **exactly one solution**.
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 98.26%)  
-**Memory:** 48 MB (beats 64.11%)  
-**Submitted:** 2026-11-28T16:52:14.464Z  
+**Runtime:** 2 ms (beats 98.92%)  
+**Memory:** 47.9 MB (beats 41.33%)  
+**Submitted:** 2026-12-27T11:16:09.306Z  
 
 ```java
 class Solution {
     public int[] twoSum(int[] numbers, int target) {
-        
-        // int n = numbers.length;
-        // int index1 = -1;
-        // int index2 = -1;
-        // for(int i=0;i<n;i++){
-        //     for(int j=i+1;j<n;j++){
+
+        // int index1 =-1;
+        //  int index2 =-1;
+
+        //  for(int i=0;i<numbers.length;i++){
+        //     for(int j=i+1;j<numbers.length;j++){
         //         if(numbers[i] + numbers[j] == target){
         //             index1 = i+1;
         //             index2 = j+1;
-        //              return new int[]{index1,index2};
-
+        //             return new int[]{index1,index2};
         //         }
         //     }
+        //  }
+        // return new int[] {index1,index2};
 
-        // }
-        //     return new int[]{index1,index2};
 
-        int i =0;
+        int i=0;
         int j = numbers.length-1;
 
         while(i<j){
-          
-          int sum = numbers[i] + numbers[j];
-          if(sum  == target){
-                return new int[]{i+1,j
-                +1};
-          }else if(sum<target){
-                         i++;
 
-          }else{
-             j--;
+            int sum = numbers[i] + numbers[j];
 
-          }
+            if(sum == target){
+                return new int[]{i+1,j+1};
+            }else if(sum < target){
+                 i++;
+            }else{
+                j--;
+            }
         }
-        return new int[]{-1,-1};
+        return new int[] {-1,-1};
     }
 }
 ```
