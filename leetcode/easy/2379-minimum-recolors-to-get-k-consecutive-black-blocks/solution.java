@@ -1,25 +1,21 @@
 class Solution {
     public int minimumRecolors(String blocks, int k) {
 
-              int min =Integer.MAX_VALUE;
-        for(int i=0;i<=blocks.length()-k;i++){
-                int count =0;
-            
-            String sub  = blocks.substring(i,i+k);
-            for(int j=0;j<sub.length();j++){
-            if(sub.charAt(j) == 'W'){
-                count++;
-            }
-             
-            }
-            if(count<min){
-                min = count;
-            }
-           
 
-        }
+             int min = Integer.MAX_VALUE;
+         for(int i=0;i<=blocks.length()-k;i++){
+                   int count =0;
+               String sub =  blocks.substring(i,i+k);
+               for(int j=0;j<sub.length();j++){
+                if(sub.charAt(j) == 'W'){
+                    count++;
+                }
+               }
+               if(count < min){
+                min = count;
+               }
+         }
         return min;
-        
     }
 }
 
