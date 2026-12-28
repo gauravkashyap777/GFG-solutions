@@ -54,31 +54,27 @@ Therefore, we return 0.
 **Language:** Java  
 **Runtime:** 4 ms (beats 3.23%)  
 **Memory:** 42.8 MB (beats 5.20%)  
-**Submitted:** 2026-12-28T09:54:27.281Z  
+**Submitted:** 2026-12-28T10:17:53.570Z  
 
 ```java
 class Solution {
     public int minimumRecolors(String blocks, int k) {
 
-              int min =Integer.MAX_VALUE;
-        for(int i=0;i<=blocks.length()-k;i++){
-                int count =0;
-            
-            String sub  = blocks.substring(i,i+k);
-            for(int j=0;j<sub.length();j++){
-            if(sub.charAt(j) == 'W'){
-                count++;
-            }
-             
-            }
-            if(count<min){
-                min = count;
-            }
-           
 
-        }
+             int min = Integer.MAX_VALUE;
+         for(int i=0;i<=blocks.length()-k;i++){
+                   int count =0;
+               String sub =  blocks.substring(i,i+k);
+               for(int j=0;j<sub.length();j++){
+                if(sub.charAt(j) == 'W'){
+                    count++;
+                }
+               }
+               if(count < min){
+                min = count;
+               }
+         }
         return min;
-        
     }
 }
 
